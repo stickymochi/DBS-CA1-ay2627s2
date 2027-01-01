@@ -151,10 +151,13 @@
           <div class="filter-group">
             <label class="filter-label">Sort By</label>
             <select id="sortBy" class="filter-input">
-              <option value="order_date">Order Date (Latest First)</option>
-              <option value="total_amount">Total Amount (Highest First)</option>
-              <option value="customer_name">Customer Name (A–Z)</option>
-              <option value="status">Status</option>
+              <option value="date_desc">Order Date (Latest First)</option>
+              <option value="date_asc">Order Date (Oldest First)</option>
+              <option value="amount_desc">Total Amount (Highest First)</option>
+              <option value="amount_asc">Total Amount (Lowest First)</option>
+              <option value="orders_desc">Order Count (Highest First)</option>
+              <option value="quantity_desc">Quantity (Highest First)</option>
+              <option value="label_asc">Group Name (A–Z)</option>
             </select>
           </div>
 
@@ -177,6 +180,32 @@
               <option value="PACKING">Packing</option>
               <option value="CANCELLED">Cancelled</option>
             </select>
+          </div>
+
+          <!-- Group By -->
+          <div class="filter-group">
+            <label class="filter-label">Group By</label>
+            <select id="groupBy" class="filter-input">
+              <option value="detail">None (Order Details)</option>
+              <option value="product">Product</option>
+              <option value="member">Member</option>
+              <option value="category">Category</option>
+              <option value="gender">Gender</option>
+              <option value="age_group">Age Group</option>
+              <option value="month">Month</option>
+            </select>
+          </div>
+
+          <!-- Min Age -->
+          <div class="filter-group">
+            <label class="filter-label">Min Age (optional)</label>
+            <input type="number" id="minAge" class="filter-input" placeholder="e.g. 25"/>
+          </div>
+
+          <!-- Max Age -->
+          <div class="filter-group">
+            <label class="filter-label">Max Age (optional)</label>
+            <input type="number" id="maxAge" class="filter-input" placeholder="e.g. 34"/>
           </div>
 
         </div>
