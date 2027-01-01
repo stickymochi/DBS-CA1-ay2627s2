@@ -319,3 +319,65 @@ body {
 
 .no-results-icon { font-size: 3rem; margin-bottom: 12px; }
 .no-results h3 { font-size: 1.1rem; margin-bottom: 6px; color: #555; }
+
+/* Single-product view (tables, stars and success messages come from /review/style.css) */
+.btn-view-reviews {
+  margin-top: 8px;
+  text-align: center;
+  text-decoration: none;
+  background: #2c7a7b;
+}
+
+.back-link { display: inline-block; margin-bottom: 16px; color: #1b6ca8; }
+.section-title { margin: 28px 0 16px; font-size: 1.3rem; }
+.comments-title { margin: 18px 0 10px; font-size: 0.95rem; }
+.small-note { font-size: 0.8rem; color: #666; }
+
+.review-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.review-card .stars { margin-left: 8px; }
+.review-card .review-text { margin: 6px 0; }
+
+/* Comments: each level of replies is moved right by the margin and padding */
+.comment { margin-bottom: 14px; }
+
+.replies {
+  margin: 12px 0 0 12px;
+  padding-left: 14px;
+  border-left: 2px solid #d1e3f0;
+}
+
+.replies:empty { display: none; }
+
+.comment-form { margin-top: 10px; max-width: 560px; }
+.comment-form.hidden { display: none; }
+
+.comment-form textarea {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.btn-small {
+  padding: 4px 12px;
+  margin-right: 6px;
+  border: 1px solid #1b6ca8;
+  border-radius: 6px;
+  background: #fff;
+  color: #1b6ca8;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.btn-small-delete { border-color: #c0392b; color: #c0392b; }

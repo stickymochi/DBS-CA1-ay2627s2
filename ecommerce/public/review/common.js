@@ -1,4 +1,4 @@
-// Small helpers shared by the 4 review pages (loaded before each page's own script.js)
+// Small helpers shared by the review pages and the product page (loaded before the page's own script.js)
 
 // Go to the login page if there is no token, otherwise show the username in the navbar
 function checkLogin() {
